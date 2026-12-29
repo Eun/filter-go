@@ -82,6 +82,15 @@ if you want to build a backend of your own.
   an unknown operator is an error, validation happens before rows are
   evaluated, dotted paths are supported, and allow-lists are optional.
 
+## Releases
+
+Merged pull requests are categorised by label: `feat` (features), `fix` (bug
+fixes) and `chore` (maintenance), plus `breaking` for breaking changes. Labels
+are applied automatically from the pull request title prefix (`feat:`, `fix:`,
+`chore:`) and can be set manually. [release-drafter](https://github.com/release-drafter/release-drafter)
+keeps a draft release up to date with these changes and picks the next version.
+Publishing a release is a manual step.
+
 ## License
 
 [MIT](LICENSE)
